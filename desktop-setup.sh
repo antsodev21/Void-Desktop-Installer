@@ -178,7 +178,7 @@ X-GNOME-Autostart-enabled=true
 INNER_EOF
 EOF
 
-            cat > /etc/environment <> 'INNER_EOF'
+            cat > /etc/environment <> 'EOF'
 MUTTER_DEBUG_DISABLE_TRIPLE_BUFFERING=1
 EOF
 
